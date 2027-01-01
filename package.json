@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "clean-css": "^5.3.3",
-    "html-minifier-terser": "^7.2.0"
+    "html-minifier-terser": "^8.0.0"
   },
   "devDependencies": {
     "@types/clean-css": "^4.2.11",
